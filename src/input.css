@@ -7,6 +7,9 @@
     margin: 0;
     padding: 0;
     font-family: poppins, sans-serif;
+    color: #333333;
+    background-color: #FAFAFA;
+    scroll-behavior: smooth;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -20,12 +23,9 @@
 
     --color-calmBlue: #5DADEC;
     --color-deepBlue: #2C3E50;
-    --color-pastelPink: #F7A8B8;
     --color-offWhite: #FAFAFA;
     --color-charcoal: #333333;
 
-    --color-skyPastel: #a7d8ff;
-    --color-lavenderPastel: #c7ceea;
 }
 
 @layer components {
@@ -34,12 +34,12 @@
   }
 
   .card {
-    @apply bg-offWhite shadow-lg border border-pastelPink rounded-2xl p-5 
+    @apply bg-offWhite shadow-lg border border-calmBlue rounded-2xl p-5 
            flex flex-col items-center text-center 
            hover:shadow-2xl transition-shadow duration-300;
   }
 
   .icons {
-    @apply text-deepBlue text-2xl
+    @apply text-2xl m-5
   }
 }

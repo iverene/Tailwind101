@@ -8,68 +8,105 @@
 </head>
 <body>
 <section class="tracking-normal">
-   <nav class="text-1xl font-bold flex justify-evenly p-5">
+   <nav class="text-1xl font-bold flex justify-evenly p-5 shadow-sm md:text-2xl">
     <a href="" class="text-deepBlue hover:text-calmBlue">Home</a>
     <a href="#about" class="text-deepBlue hover:text-calmBlue">About</a>
     <a href="#projects" class="text-deepBlue hover:text-calmBlue">Projects</a>
    </nav>
-
-  <h1 class="text-2xl m-5 flex justify-center font-bold text-pastelPink">Mini Portfolio</h1>
-
-  <p class="p-10 text-base/8 indent-2">I'm Iverene Grace M. Causapin, an aspiring web developer who builds more than just a websites-I craft digital experiences that connect ideas with people. Blending creativity and logic, I transform concepts into sleek and purposeful designs. </p>
-  <p class="text-xl italic text-center p-5">"Code is my canvas, and the web is where my ideas come to life.</p>
+   <div class="p-8">
+    <div class="md:flex items-center justify-center">
+      <img src="assets\id-picture.jpg" class="rounded-2xl border-2 border-deepBlue hover:shadow-2xl flex justify-center items-center mx-20 md:w-70 h-90 lg:w-80 h-100 xl:w-90 h-110" alt="id">
+      <div>
+        <p class="p-10 text-base/8 indent-4 text-justify md:text-xl lg:text-2xl xl:3xl">I'm <b>Iverene Grace M. Causapin</b>, an aspiring web developer who builds more than just a websites-I craft digital experiences that connect ideas with people. <em>Blending creativity and logic</em>, I transform concepts into sleek and purposeful designs. </p>
+        <p class="text-xl italic text-center p-5 md:text-lg lg:text-xl lg:text-2xl">"Code is my canvas, and the web is where my ideas come to life.</p>
+      </div>
+      
+    </div>
+    
+    
+  </div>
+  
 </section>
 
-<section id="about">
-  <h1 class="text-2xl decoration-solid p-5 text-deepBlue hover:underline decoration-1 underline-offset-8">About Me</h1>
+<section id="about" class="bg-deepBlue text-offWhite p-5">
+  <h1 class="text-2xl font-bold italic decoration-solid p-5 hover:underline decoration-1 underline-offset-8 md:text-3xl lg:text-4xl xl:text-5xl">About Me</h1>
+  <div class="flex flex-col justify-evenly md:flex-row lg:items-center">
+    <div class="m-5">
+    <h2 class="text-lg font-bold px-5 md:text-xl lg:2xl xl:3xl">Academic</h2>
+    <div class="text-base md:text-lg lg:xl xl:2xl">
+      <ul class="list-disc pl-5">
+       <li>3rd Year Student Bachelor of Science in Information Technology</li>
+       <li>Major in Business Analytics</li>
+       <li>SSC Alangilan - Balayan - Committee Chairperson on Records</li>
+     </ul>
+    </div>
+    
+    </div>
 
-  <ul class="list-disc">
-    <li>3rd Year Student Bachelor of Science in Information Technology</li>
-    <li>Major in Business Analytics</li>
-    <li>SSC Alangilan - Balayan - Committee Chairperson on Records</li>
-  </ul>
+    <div>
+      <h2 class="text-lg font-bold px-5 md:text-xl lg:2xl xl:3xl">Tech Stacks</h2>
+      <div class="text-base md:text-lg lg:xl xl:2xl">
+        <ul class="list-disc pl-5 list-inside">
+        <h3><i class="fas fa-computer text-xl text-offWhite m-3"></i> Frontend</h3>
+        <li>HTML</li>
+        <li>CSS Bootstrap and Tailwind</li>
+        <li>JavaScript</li>
+        <li>React.js</li>
+        <h3><i class="fas fa-screwdriver-wrench text-xl text-offWhite m-3"></i>Backend</h3>
+        <li>Python</li>
+        <li>MySQL</li>
+        <h3><i class="fas fa-palette text-xl text-offWhite m-3"></i>Design</h3>
+        <li>Canva</li>
+        <li>Lightroom</li>
+        <li>Figma</li>
+      </ul>
+      </div>
+      
+    </div>
+  </div>
+  
+  
+
+
 </section>
 
 <section id="projects">
-  <h1 class="text-2xl decoration-solid p-5 text-deepBlue hover:underline decoration-1 underline-offset-8">Projects</h1>
+
+  <h1 class="text-2xl font-bold italic decoration-solid p-5 hover:underline decoration-1 underline-offset-8 md:text-3xl lg:text-4xl xl:text-5xl">Projects</h1>
 
   <div class="cards">
     <div class="card">
-      <p class="font-raleway text-xl italic">ashiflix</p>
-      <p>A personalized platform that suggests movies and dramas. It is designed to make discovering stories effortless and enjoyable through a user-friendly interface.</p>
+      <p class="font-raleway text-xl italic font-bold md:text-2xl m-3">ashiflix</p>
+      <p class="text-base md:text-lg">A personalized platform that suggests movies and dramas. It is designed to make discovering stories effortless and enjoyable through a user-friendly interface.</p>
     </div>
 
     <div class="card">
-      <p class="font-raleway text-xl italic">MindCare</p>
-      <p>A safe digital space for self-reflection and emotional wellness. This journal platform allows users to record their thoughts and receive an encouraging letter.</p>
+      <p class="font-raleway text-xl italic font-bold md:text-2xl m-3">MindCare</p>
+      <p class="text-base md:text-lg">A safe digital space for self-reflection and emotional wellness. This journal platform allows users to record their thoughts and receive an encouraging letter.</p>
     </div>
 
     <div class="card">
-      <p class="font-raleway text-xl italic">Digital Literacy Course</p>
-      <p>An interactive learning platform that helps users build essential digital skills through guided lessons and quizzes. It bridges the gap between curiosity and digital competence.</p>
+      <p class="font-raleway text-xl italic font-bold md:text-2xl m-3">Digital Literacy Course</p>
+      <p class="text-base md:text-lg">An interactive learning platform that helps users build essential digital skills through guided lessons and quizzes. It bridges the gap between curiosity and digital competence.</p>
     </div>
 
     <div class="card">
-      <p class="font-raleway text-xl italic">Point-of-Sale System with Analytics and AI Insight</p>
-      <p>A smart POS system that not only manages sales but also analyzes data and provides AI-powered insights. It helps businesses forecast trends, understand [erformance, and make informed decisions.</p>
+      <p class="font-raleway text-xl italic font-bold md:text-2xl m-3">Point-of-Sale System with Analytics and AI Insight</p>
+      <p class="text-base md:text-lg">A smart POS system that not only manages sales but also analyzes data and provides AI-powered insights. It helps businesses forecast trends, understand [erformance, and make informed decisions.</p>
     </div>
-
   </div>
 </section>
 
-<footer>
-  <div class="flex gap-16 text-left">
-    <div>
-      <h1 class="text-2xl decoration-solid p-5 text-deepBlue hover:underline decoration-1 underline-offset-8">Contact</h1>
+<footer class="bg-deepBlue text-offWhite">
+  <div class="flex flex-col md:flex-row md:justify-center">
+      <h1 class="text-2xl decoration-solid p-3 hover:underline decoration-1 underline-offset-8 text-center md:hidden">Contact</h1>
       <div class="flex justify-evenly">
         <i class="fab fa-facebook icons"></i>
         <i class="fab fa-linkedin icons"></i>
         <i class="fab fa-github icons"></i>
         <i class="fas fa-envelope icons"></i>
       </div>
-      
-
-    </div>
+  
   </div>
   
 
