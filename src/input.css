@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+@layer base {
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: poppins, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: raleway, sans-serif;
+    }
+}
+
+@theme {
+    --font-raleway: "Raleway", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+
+    --color-calmBlue: #5DADEC;
+    --color-deepBlue: #2C3E50;
+    --color-pastelPink: #F7A8B8;
+    --color-offWhite: #FAFAFA;
+    --color-charcoal: #333333;
+
+    --color-skyPastel: #a7d8ff;
+    --color-lavenderPastel: #c7ceea;
+}
+
+@layer components {
+  .cards {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 p-5;
+  }
+
+  .card {
+    @apply bg-offWhite shadow-lg border border-pastelPink rounded-2xl p-5 
+           flex flex-col items-center text-center 
+           hover:shadow-2xl transition-shadow duration-300;
+  }
+
+  .icons {
+    @apply text-deepBlue text-2xl
+  }
+}
