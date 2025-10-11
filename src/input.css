@@ -52,6 +52,7 @@ h1 {
 h2 {
   @apply text-lg font-bold px-5 md:text-xl lg:2xl xl:3xl;
 }
+
 .cards {
   @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 p-5;
 }
