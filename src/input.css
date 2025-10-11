@@ -17,6 +17,8 @@
     }
 }
 
+
+
 @theme {
     --font-raleway: "Raleway", sans-serif;
     --font-poppins: "Poppins", sans-serif;
@@ -30,7 +32,7 @@
 
 @layer components {
   .cards {
-    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 p-5;
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 p-5;
   }
 
   .card {
@@ -41,5 +43,26 @@
 
   .icons {
     @apply text-2xl m-5
+  }
+  .place-container {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 m-5  
+  }
+
+  .place-card {
+    @apply bg-offWhite shadow-lg border border-deepBlue rounded-2xl p-5
+            hover:shadow-2xl transition-shadow duration-300
+            flex flex-col justify-center items-center text-center;
+  }
+
+  .place-card img {
+    @apply rounded-xl mb-3 w-80 h-50 md:w-60 object-cover;
+  }
+
+  .place-card h2 {
+    @apply font-raleway text-xl italic font-bold m-3;
+  }
+  
+  .place-card h2 i {
+    @apply text-deepBlue mx-3;
   }
 }
